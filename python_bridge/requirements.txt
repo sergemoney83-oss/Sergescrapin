@@ -1,0 +1,7 @@
+MetaTrader5
+fastapi
+uvicorn
+scikit-learn
+joblib
+requests
+numpy
